@@ -91,6 +91,8 @@ def extract_attribute_uuid(sess):
     if input_tag and input_tag.has_attr("value"):
         return input_tag["value"]
     import re
+import utils.transport
+import utils.session
     match = re.search(r'ATTRIBUTE_UUID=([A-F0-9]+)', resp.text)
     if match:
         return match.group(1)
